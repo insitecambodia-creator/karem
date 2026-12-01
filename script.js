@@ -2,9 +2,12 @@
   'use strict';
 
   /* ---------- Language ---------- */
-  // The French pages (/fr/) set <html lang="fr">. Category and flavour names stay
-  // in English in the data below; French pages show them through these maps.
-  const isFrench = (document.documentElement.lang || '').toLowerCase().startsWith('fr');
+  // The French (/fr/) and Chinese (/zh/) pages set <html lang="fr"|"zh">. Category and
+  // flavour names stay in English in the data below; translated pages show them through
+  // these maps.
+  const htmlLang = (document.documentElement.lang || '').toLowerCase();
+  const isFrench = htmlLang.startsWith('fr');
+  const isChinese = htmlLang.startsWith('zh');
 
   const FR_CATEGORIES = {
     'Classic Ice Cream': 'Glaces classiques',
@@ -35,6 +38,35 @@
     'Mint Chocolate Chips': 'Menthe pépites de chocolat', 'Yoghurt Lime': 'Yaourt citron vert'
   };
 
+  const ZH_CATEGORIES = {
+    'Classic Ice Cream': '经典冰淇淋',
+    'Asian Collection': '亚洲风味系列',
+    'Fruit Sorbets': '水果雪芭',
+    'Special Collection': '特色系列'
+  };
+
+  const ZH_FLAVOURS = {
+    'Vanilla': '香草', 'Chocolate': '巧克力', 'Chocolate Chips': '巧克力脆片',
+    'Chocolate Extreme': '浓情巧克力', 'White Chocolate': '白巧克力', 'Coffee': '咖啡',
+    'Caramel': '焦糖', 'Salted Butter Caramel': '咸黄油焦糖', 'Hazelnut': '榛子',
+    'Pistachio': '开心果', 'Rum Raisin': '朗姆葡萄干', 'Tiramisu': '提拉米苏', 'Speculoos': '比利时香料饼干',
+    'Baileys': '百利甜酒', 'Wild Berries': '野莓', 'Vanilla Brownies': '香草布朗尼',
+    'Vanilla Cookies': '香草曲奇', 'Cinnamon': '肉桂',
+    'Matcha Green Tea': '抹茶绿茶', 'Green Tea': '绿茶', 'Black Sesame': '黑芝麻',
+    'Pandan Leaves': '班兰叶', 'Taro': '芋头', 'Durian': '榴莲', 'Jackfruit': '菠萝蜜',
+    'Ginger': '姜', 'Ginger Lemongrass': '姜香茅草', 'Honey (Mondolkiri)': '蜂蜜（蒙多基里）',
+    'Pepper Kampot': '贡布胡椒', 'Chocolate Extreme Pepper': '浓情巧克力胡椒',
+    'Wasabi': '芥末', 'Romdeng Lemongrass': '柬式香茅',
+    'Mango': '芒果', 'Mango Passion': '芒果百香果', 'Passion': '百香果', 'Pineapple': '菠萝',
+    'Strawberry': '草莓', 'Raspberry': '覆盆子', 'Blueberry': '蓝莓', 'Orange': '橙子',
+    'Pear': '梨', 'Melon': '哈密瓜', 'Coconut': '椰子', 'Coconut Chili': '椰子辣椒',
+    'Coconut Ginger': '椰子姜', 'Lime': '青柠', 'Lime Basil': '青柠罗勒',
+    'Lime Kampot Pepper': '青柠贡布胡椒', 'Lychee': '荔枝', 'Longan': '龙眼',
+    'Soursop': '刺果番荔枝', 'Red Dragon Fruit': '红火龙果', 'Strawberry Basil': '草莓罗勒',
+    'Almond Milk': '杏仁奶', 'Banana': '香蕉', 'Banana Caramelised Peanuts': '香蕉焦糖花生',
+    'Mint Chocolate Chips': '薄荷巧克力脆片', 'Yoghurt Lime': '酸奶青柠'
+  };
+
   const t = isFrench ? {
     category: name => FR_CATEGORIES[name] || name,
     flavour: name => FR_FLAVOURS[name] || name,
@@ -42,6 +74,13 @@
     sending: 'Envoi…',
     success: 'Merci\u00A0! Nous revenons vers vous très vite.',
     error: 'Une erreur s’est produite. Réessayez ou écrivez à karemcambodia@gmail.com.'
+  } : isChinese ? {
+    category: name => ZH_CATEGORIES[name] || name,
+    flavour: name => ZH_FLAVOURS[name] || name,
+    count: (n, cat) => `${cat}：共 ${n} 种口味`,
+    sending: '发送中…',
+    success: '谢谢！我们会尽快与您联系。',
+    error: '出现错误，请重试，或发送邮件至 karemcambodia@gmail.com。'
   } : {
     category: name => name,
     flavour: name => name,
