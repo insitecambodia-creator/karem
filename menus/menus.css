@@ -85,6 +85,17 @@
 .menu-category { margin: 0 0 48px; }
 .menu-category h2 { font-size: 24px; margin: 0 0 8px; }
 .menu-category__note { font-size: 13.5px; font-style: italic; color: var(--gold); margin: 0 0 20px; }
+.menu-subheading {
+  font-size: 11px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--gold);
+  font-weight: 700;
+  margin: 36px 0 12px;
+  padding-top: 24px;
+  border-top: 1px solid var(--line);
+}
+.menu-subheading:first-child { margin-top: 0; padding-top: 0; border-top: none; }
 .menu-item { padding: 16px 0; border-bottom: 1px solid var(--line); }
 .menu-item:last-child { border-bottom: none; }
 .menu-item__row {
@@ -122,6 +133,35 @@
 .menu-item__or { font-size: 12.5px; font-weight: 600; letter-spacing: .5px; text-transform: uppercase; color: var(--gold); margin: 6px 0; }
 .menu-item__note { font-style: italic; color: var(--gold) !important; }
 .menu-item__badge { display: inline-block; height: 16px; width: 16px; margin-left: 6px; vertical-align: middle; }
+.menu-tag {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: .6px;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-top: 6px;
+}
+.menu-tag--veg { color: #3C7A4B; }
+
+/* ---------- Jump nav (long menus) ---------- */
+.menu-jumpnav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin: 0 0 56px;
+}
+.menu-jumpnav a {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ink);
+  text-decoration: none;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  padding: 8px 16px;
+}
+.menu-jumpnav a:hover { border-color: var(--gold); color: var(--gold); }
 
 @media (max-width: 560px) {
   .menu-item__row { flex-direction: column; gap: 2px; }
