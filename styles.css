@@ -366,7 +366,7 @@ h2 { font-size: 42px; line-height: 1.2; }
   display: flex;
   align-items: flex-end;
   padding: 0 0 72px;
-  background: url("assets/images/hero-icecream.webp") center 30% / cover no-repeat;
+  background: url("assets/images/karem-hero-dec26.webp") 72% 30% / cover no-repeat;
 }
 .hero__scrim {
   position: absolute;
