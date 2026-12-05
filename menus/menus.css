@@ -212,3 +212,38 @@
 }
 .menu-footer img { margin: 0 auto 16px; opacity: .8; }
 .menu-footer p { font-size: 13px; margin: 0; }
+
+/* ---------- Menus index ---------- */
+.menus-town { margin: 0 0 44px; }
+.menus-town h2 { font-size: 24px; margin: 0 0 16px; }
+.menus-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 16px;
+}
+.menus-card {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  height: 100%;
+  padding: 22px 24px;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  color: inherit;
+  text-decoration: none;
+  transition: border-color .2s, transform .2s;
+}
+.menus-card:hover, .menus-card:focus-visible { border-color: var(--gold); transform: translateY(-2px); }
+.menus-card__cuisine { font-size: 11px; font-weight: 700; letter-spacing: 1.2px; text-transform: uppercase; color: var(--gold); }
+.menus-card__name { font-size: 19px; font-weight: 600; color: var(--ink); }
+.menus-card__desc { font-size: 14px; line-height: 1.55; color: var(--brown); }
+.menus-card__addr { font-size: 13px; color: var(--brown); opacity: .8; }
+.menus-card__cta { margin-top: auto; padding-top: 10px; font-size: 14px; font-weight: 600; color: var(--ink); }
+.menus-card:hover .menus-card__cta { color: var(--gold); }
+@media (max-width: 560px) {
+  .menus-list { grid-template-columns: 1fr; }
+}
