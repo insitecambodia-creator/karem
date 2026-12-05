@@ -247,3 +247,18 @@
 @media (max-width: 560px) {
   .menus-list { grid-template-columns: 1fr; }
 }
+
+/* ---------- Desserts by restaurant ---------- */
+.dessert-item { padding: 18px 0; border-bottom: 1px solid var(--line); }
+.dessert-item:last-child { border-bottom: none; }
+.dessert-item__head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
+.dessert-item__head h3 { font-size: 17px; font-weight: 600; margin: 0; color: var(--ink); }
+.dessert-item__count { flex: none; font-size: 11px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; color: var(--gold); white-space: nowrap; }
+.dessert-item__desc { font-size: 14px; color: var(--brown); margin: 4px 0 0; }
+.dessert-item__places { list-style: none; margin: 10px 0 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
+.dessert-item__places li { font-size: 14.5px; color: var(--brown); }
+.dessert-item__places a { font-weight: 600; color: var(--ink); text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 3px; }
+.dessert-item__places a:hover { color: var(--gold); text-decoration-color: var(--gold); }
+.dessert-item__town { font-size: 13px; opacity: .75; }
+.dessert-item__town::before { content: "· "; }
+.dessert-item__extra { display: block; font-size: 13px; font-style: italic; color: var(--gold); }
