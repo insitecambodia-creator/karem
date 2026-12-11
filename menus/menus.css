@@ -212,6 +212,17 @@
 }
 .menu-footer img { margin: 0 auto 16px; opacity: .8; }
 .menu-footer p { font-size: 13px; margin: 0; }
+.menu-footer .menu-footer__disclaimer {
+  max-width: 560px;
+  margin: 0 auto 28px;
+  padding: 16px 20px;
+  background: var(--pale-gold);
+  border-radius: 14px;
+  font-size: 14px;
+  line-height: 1.6;
+}
+.menu-footer__disclaimer a { color: inherit; }
+.menu-disclaimer { text-align: center; }
 
 /* ---------- Menus index ---------- */
 .menus-town { margin: 0 0 44px; }
