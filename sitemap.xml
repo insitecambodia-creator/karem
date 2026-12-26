@@ -37,7 +37,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://karem-icecream.com/blog/index.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://karem-icecream.com/fr/blog/index.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://karem-icecream.com/blog/index.html"/>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -46,7 +46,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://karem-icecream.com/blog/index.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://karem-icecream.com/fr/blog/index.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://karem-icecream.com/blog/index.html"/>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -118,6 +118,30 @@
     <lastmod>2026-12-15</lastmod>
     <image:image>
       <image:loc>https://karem-icecream.com/assets/images/blogpost3.webp</image:loc>
+    </image:image>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://karem-icecream.com/blog/choose-ice-cream-flavours-restaurant-menu.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://karem-icecream.com/blog/choose-ice-cream-flavours-restaurant-menu.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://karem-icecream.com/fr/blog/choisir-parfums-glace-carte-restaurant.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://karem-icecream.com/blog/choose-ice-cream-flavours-restaurant-menu.html"/>
+    <lastmod>2026-12-25</lastmod>
+    <image:image>
+      <image:loc>https://karem-icecream.com/assets/images/blogpost4.webp</image:loc>
+    </image:image>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://karem-icecream.com/fr/blog/choisir-parfums-glace-carte-restaurant.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://karem-icecream.com/blog/choose-ice-cream-flavours-restaurant-menu.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://karem-icecream.com/fr/blog/choisir-parfums-glace-carte-restaurant.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://karem-icecream.com/blog/choose-ice-cream-flavours-restaurant-menu.html"/>
+    <lastmod>2026-12-25</lastmod>
+    <image:image>
+      <image:loc>https://karem-icecream.com/assets/images/blogpost4.webp</image:loc>
     </image:image>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
