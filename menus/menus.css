@@ -221,7 +221,7 @@
   font-size: 14px;
   line-height: 1.6;
 }
-.menu-footer__disclaimer a, .menu-disclaimer a { color: inherit; }
+.menu-footer__disclaimer a { color: inherit; }
 .menu-disclaimer { text-align: center; }
 
 /* ---------- Menus index ---------- */
