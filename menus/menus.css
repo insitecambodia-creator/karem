@@ -43,6 +43,18 @@
   margin: 0 auto;
   padding: var(--section-pad) var(--gutter);
 }
+.menu-back {
+  display: block;
+  width: fit-content;
+  padding: 12px 0;
+  margin: -12px 0 20px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--ink);
+  text-decoration: none;
+}
+.menu-back:hover { color: var(--gold); }
+.menu-back--end { margin: 32px auto 0; }
 .menu-intro { max-width: 640px; margin: 0 auto 56px; text-align: center; }
 .menu-intro__logo { height: 110px; width: 110px; border-radius: 50%; object-fit: cover; margin: 0 auto 24px; }
 .menu-intro h1 { font-size: 38px; margin: 0 0 12px; }
