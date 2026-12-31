@@ -92,6 +92,7 @@
   .menu-intro h1 { font-size: 28px; }
   .menu-intro__logo { height: 84px; width: 84px; }
 }
+.menu-intro__logo--wide { height: auto; width: 280px; max-width: 100%; border-radius: 0; mix-blend-mode: multiply; }
 
 /* ---------- Categories & items ---------- */
 .menu-category { margin: 0 0 48px; }
